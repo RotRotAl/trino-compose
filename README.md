@@ -51,13 +51,6 @@ thats it!
 
     for row in cursor.fetchall():
         print(row)
-
-    cursor = conn.cursor()
-
-    cursor.execute("SHOW CATALOGS")
-
-    for row in cursor.fetchall():
-        print(row)
     ```
 
 ### Contribute & Support
